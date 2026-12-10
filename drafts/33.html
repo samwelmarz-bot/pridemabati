@@ -1,0 +1,1051 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pride Mabati - where quality meets affordability</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fffbe6',
+                            100: '#fff3b0',
+                            300: '#ffe066',
+                            400: '#ffd026',
+                            500: '#e6b800', // Primary Royal Yellow
+                            600: '#cc9900',
+                            700: '#997300',
+                            dark: '#141414',
+                            surface: '#1c1c1c',
+                            card: '#242424'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Animations & Styles */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0d0d0d;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        .gradient-yellow-bg {
+            background: linear-gradient(135deg, #ffd026 0%, #e6b800 100%);
+        }
+
+        .text-gradient-yellow {
+            background: linear-gradient(135deg, #ffe066 0%, #ffd026 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-card {
+            background: rgba(36, 36, 36, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 208, 38, 0.4);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(255, 208, 38, 0.15);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #141414;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ffd026;
+        }
+
+        .badge-glow {
+            box-shadow: 0 0 15px rgba(255, 208, 38, 0.3);
+        }
+
+        /* Encrypted Code Animation */
+        .encrypted-text {
+            font-family: monospace;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body class="bg-[#0f0f0f] text-gray-100 antialiased selection:bg-brand-400 selection:text-black">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-brand-400 text-black font-semibold text-xs md:text-sm py-2 px-4 text-center flex justify-between items-center z-50 relative">
+        <div class="container mx-auto flex justify-between items-center">
+            <span class="hidden md:inline"><i class="fa-solid fa-truck-fast mr-2"></i> Free Countrywide Delivery on Orders Above 50k shs</span>
+            <span class="md:hidden"><i class="fa-solid fa-truck-fast mr-1"></i> Fast Countrywide Delivery Available!</span>
+            <div class="flex items-center space-x-4 text-xs">
+                <a href="tel:+254704316682" class="hover:underline flex items-center"><i class="fa-solid fa-phone mr-1"></i> +254 704316682</a>
+                <span class="hidden sm:inline">|</span>
+                <a href="https://wa.me/254704316682" target="_blank" class="hover:underline hidden sm:flex items-center"><i class="fa-brands fa-whatsapp mr-1 text-green-800"></i> WhatsApp Sales</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="sticky top-0 z-40 glass-panel border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <!--
+                <div class="flex items-center space-x-3">
+                    <a href="#" class="flex items-center space-x-2 group">
+                        <div class="w-11 h-11 bg-brand-400 rounded-xl flex items-center justify-center text-black font-black text-2xl shadow-lg group-hover:scale-105 transition-transform">
+                            p
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-xl font-extrabold tracking-tight text-white flex items-center">
+                                pride <span class="text-brand-400 ml-1">MABATI</span>
+                            </span>
+                            <span class="text-[10px] text-gray-400 tracking-widest uppercase font-semibold">Factory Direct Roofing</span>
+                        </div>
+                    </a>
+                </div>
+                -->
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                    <a href="#home" class="hover:text-brand-400 transition-colors">Home</a>
+                    <a href="#products" class="hover:text-brand-400 transition-colors">Products</a>
+                    <a href="#calculator" class="hover:text-brand-400 transition-colors flex items-center"><i class="fa-solid fa-calculator text-brand-400 mr-1.5"></i> Estimator</a>
+                    <a href="#how-to-order" class="hover:text-brand-400 transition-colors">How to Order</a>
+                    <a href="#gallery" class="hover:text-brand-400 transition-colors">Gallery</a>
+                    <a href="#about" class="hover:text-brand-400 transition-colors">About Us</a>
+                </div>
+
+                <!-- Header Actions -->
+                <div class="flex items-center space-x-4">
+                    <!-- Price Encryption Lock Toggle -->
+                    <button id="priceToggleBtn" onclick="togglePriceEncryption()" title="Toggle Price Encryption Mode" class="px-3 py-2 rounded-lg bg-gray-800/80 hover:bg-gray-700 text-xs font-mono text-gray-300 border border-gray-700 flex items-center space-x-2 transition-all">
+                        <i id="lockIcon" class="fa-solid fa-lock text-brand-400"></i>
+                        <span id="lockStatusText" class="hidden sm:inline">Prices: Encrypted</span>
+                    </button>
+
+                    <!-- Cart Trigger Button -->
+                    <button onclick="toggleCartDrawer()" class="relative p-2.5 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gray-700 text-gray-200 transition-all flex items-center">
+                        <i class="fa-solid fa-cart-shopping text-lg text-brand-400"></i>
+                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 bg-brand-400 text-black text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center hidden">0</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobileMenu" class="hidden md:hidden glass-panel border-b border-gray-800 px-4 pt-2 pb-4 space-y-3">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Home</a>
+            <a href="#products" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Products Profile</a>
+            <a href="#calculator" onclick="toggleMobileMenu()" class="block py-2 text-brand-400 font-semibold"><i class="fa-solid fa-calculator mr-2"></i> Roofing Calculator</a>
+            <a href="#how-to-order" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">How to Order</a>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Projects Gallery</a>
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">About Factory</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden">
+        <!-- Background Decorative Elements -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Column Text -->
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-brand-400/10 border border-brand-400/30 text-brand-400 text-xs md:text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
+                        <span>Kenya's #1 Ultra-Durable Steel Roofing Sheets</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
+                        Build For Generations With <span class="text-gradient-yellow">pride Mabati</span> Premium Roofing
+                    </h1>
+
+                    <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Direct-from-factory corrugated, box profile, galvanized reject, tile, and versatile roof sheets. Engineered with advanced anti-rust zinc coating and color-fade protection technology.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#products" class="w-full sm:w-auto px-8 py-4 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center justify-center space-x-2 text-base">
+                            <span>Explore Profiles</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="#calculator" class="w-full sm:w-auto px-8 py-4 bg-gray-800/90 hover:bg-gray-800 text-white font-semibold rounded-xl border border-gray-700 hover:border-brand-400 transition-all flex items-center justify-center space-x-2 text-base">
+                            <i class="fa-solid fa-calculator text-brand-400"></i>
+                            <span>Instant Price Estimator</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="pt-6 border-t border-gray-800/80 grid grid-cols-3 gap-4 text-center lg:text-left">
+                        <div>
+                            <div class="text-2xl font-black text-white">50+ Years</div>
+                            <div class="text-xs text-gray-400">Lifespan Guarantee</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-black text-white">Gauge 28 & 30</div>
+                            <div class="text-xs text-gray-400">Certified Thickness</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-black text-white">Factory Direct</div>
+                            <div class="text-xs text-gray-400">Unbeatable Prices</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column Showcase Image & Quick Banner -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Decorative Frame -->
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-400 to-amber-600 rounded-3xl blur opacity-30"></div>
+                        <div class="relative glass-card rounded-2xl overflow-hidden p-2">
+                            <img src="image1.jpg" alt="Modern Metal Roof Building" class="w-full h-[380px] object-cover rounded-xl">
+                            
+                            <!-- Floating Card -->
+                            <div class="absolute bottom-6 left-6 right-6 glass-panel p-4 rounded-xl border border-white/10 flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-brand-400 rounded-lg flex items-center justify-center text-black font-bold text-xl flex-shrink-0">
+                                    <i class="fa-solid fa-shield-halved"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-white">Anti-Fade UV Protection</h4>
+                                    <p class="text-xs text-gray-300">Resists harsh tropical sun, rain & corrosion.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE ROOFING CALCULATOR SECTION -->
+    <section id="calculator" class="py-16 bg-brand-surface/60 border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Smart Tool</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Instant Roofing Sheet Calculator</h2>
+                <p class="text-gray-400 text-sm mt-2">Estimate your roofing sheet requirement and project cost instantly.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Calculator Inputs -->
+                <div class="lg:col-span-7 glass-card p-6 md:p-8 rounded-2xl space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Profile Selection -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Select Mabati Profile</label>
+                            <select id="calcProfile" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                                <option value="470" data-name="Box Profile">Box Profile (KSh 470/m)</option>
+                                <option value="550" data-name="Brick Tile">Brick Tile (KSh 550/m)</option>
+                                <option value="470" data-name="Corrugated">Corrugated Standard (KSh 470/m)</option>
+                                <option value="550" data-name="Versatile Tile">Versatile Tile (KSh 550/m)</option>
+                                <option value="550" data-name="zeeh tile">zeeh tile (KSh 550/m)</option>
+                            </select>
+                        </div>
+
+                        <!-- Gauge Selection -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Select Gauge Thickness</label>
+                            <select id="calcGauge" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                                <option value="1.0">Gauge 30 (Standard Duty)</option>
+                                <option value="1.18">Gauge 28 (Heavy Duty - Recommended)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Sheet Length -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Sheet Length (Meters)</label>
+                            <input type="number" id="calcLength" value="3.0" min="1" max="12" step="0.5" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                        </div>
+
+                        <!-- Quantity -->
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Total Number of Sheets</label>
+                            <input type="number" id="calcQuantity" value="20" min="1" max="1000" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                        </div>
+                    </div>
+
+                    <!-- Accessories Checkboxes -->
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 mb-2">Include Accessories & Accessories</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label class="flex items-center space-x-3 bg-gray-900/60 p-3 rounded-xl border border-gray-800 cursor-pointer">
+                                <input type="checkbox" id="calcRidge" class="rounded bg-gray-800 border-gray-700 text-brand-400 focus:ring-brand-400">
+                                <span class="text-xs text-gray-300">Matching Ridge Caps (+15%)</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-gray-900/60 p-3 rounded-xl border border-gray-800 cursor-pointer">
+                                <input type="checkbox" id="calcNails" class="rounded bg-gray-800 border-gray-700 text-brand-400 focus:ring-brand-400">
+                                <span class="text-xs text-gray-300">Roofing Nails / Rubber Screws (+5%)</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculator Output / Result Card -->
+                <div class="lg:col-span-5 glass-card p-6 md:p-8 rounded-2xl border-l-4 border-l-brand-400 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-4 border-b border-gray-800 pb-3">Estimated Order Summary</h3>
+                        
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between text-gray-400">
+                                <span>Selected Profile:</span>
+                                <span id="summaryProfile" class="font-semibold text-white">Box Profile</span>
+                            </div>
+                            <div class="flex justify-between text-gray-400">
+                                <span>Effective Thickness:</span>
+                                <span id="summaryGauge" class="font-semibold text-white">Gauge 28</span>
+                            </div>
+                            <div class="flex justify-between text-gray-400">
+                                <span>Total Coverage Area:</span>
+                                <span id="summaryArea" class="font-semibold text-white">60.0 Sq. Meters</span>
+                            </div>
+                            <div class="flex justify-between text-gray-400">
+                                <span>Base Price Estimate:</span>
+                                <span id="summaryBasePrice" class="font-semibold text-white">KSh 75,000</span>
+                            </div>
+                        </div>
+
+                        <div class="my-6 p-4 rounded-xl bg-gray-900/90 border border-brand-400/30 text-center">
+                            <span class="text-xs text-gray-400 block mb-1">Estimated Total Investment</span>
+                            <div id="calcGrandTotal" class="text-3xl font-black text-brand-400">KSh 88,500</div>
+                            <span id="priceEncryptedNotice" class="text-[10px] text-gray-400 mt-1 block">(Price encryption mode is active. Decrypt via top navbar for details.)</span>
+                        </div>
+                    </div>
+
+                    <button onclick="addCalculatedToCart()" class="w-full py-3.5 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        <span>Add Calculated Sheets To Cart</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div>
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Our Catalog</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Featured Mabati Profiles</h2>
+                <p class="text-gray-400 text-sm mt-1">High grade prepainted galvanized steel roof sheets.</p>
+            </div>
+
+            <!-- Profile Filters -->
+            <div class="mt-6 md:mt-0 flex flex-wrap gap-2" id="filterContainer">
+                <button onclick="filterProducts('all')" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-brand-400 text-black">All Profiles</button>
+                <button onclick="filterProducts('tile')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">Tile Profiles</button>
+                <button onclick="filterProducts('box')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">Box Profiles</button>
+                <button onclick="filterProducts('corrugated')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">Corrugated</button>
+            </div>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="productsGrid">
+            <!-- Rendered by JavaScript -->
+        </div>
+    </section>
+
+    <!-- HOW TO ORDER SECTION -->
+    <section id="how-to-order" class="py-20 bg-brand-surface border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Simple Process</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">How To Order From Bread Mabati</h2>
+                <p class="text-gray-400 text-sm mt-2">Get your roofing sheets delivered to your construction site in 4 easy steps.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Step 1 -->
+                <div class="glass-card p-6 rounded-2xl relative text-center">
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        1
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Select Profile & Gauge</h3>
+                    <p class="text-xs text-gray-400">Choose from Box Profile, Brick Tile, Corrugated, or Versatile in Gauge 28 or 30.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="glass-card p-6 rounded-2xl relative text-center">
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        2
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Calculate / Decrypt Price</h3>
+                    <p class="text-xs text-gray-400">Use our live roofing tool to get an instant quote or decrypt exact sheet pricing.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="glass-card p-6 rounded-2xl relative text-center">
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        3
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Confirm Order & Pay</h3>
+                    <p class="text-xs text-gray-400">Submit your order directly via WhatsApp or Phone call to our factory sales team.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="glass-card p-6 rounded-2xl relative text-center">
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                        4
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Express Site Delivery</h3>
+                    <p class="text-xs text-gray-400">Sit back as our transport trucks deliver your mabati straight to your site anywhere in Kenya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Our Work</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Completed Client Projects</h2>
+            <p class="text-gray-400 text-sm mt-2">See how Bread Mabati transforms modern houses, commercial buildings, and homes.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="glass-card rounded-2xl overflow-hidden group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="image2.jpg" alt="Roofing Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs text-brand-400 font-bold">Nairobi Residence</span>
+                        <h4 class="text-base font-bold text-white">Charcoal Grey Brick Tile</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl overflow-hidden group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="image3.jpg" alt="Roofing Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs text-brand-400 font-bold">Eldoret Villa</span>
+                        <h4 class="text-base font-bold text-white">Tile Red Versatile Roof</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-2xl overflow-hidden group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="image4.jpg" alt="Roofing Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <span class="text-xs text-brand-400 font-bold">Mombasa Commercial Complex</span>
+                        <h4 class="text-base font-bold text-white">Blue Box Profile Heavy Duty</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-brand-surface border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Why Choose Us</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Direct From Factory Quality Control</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Bread Mabati was established to provide durable, aesthetically pleasing, and affordable roofing sheets across East Africa. Inspired by industry standards, our steel is coated with protective Zinc-Aluminum alloy layers that prevent corrosion even in salty coastal environments.
+                    </p>
+                    <div class="space-y-3 pt-2">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-1"></i>
+                            <span class="text-sm text-gray-300">High Tensile Strength Steel Coils (0.28mm - 0.40mm thick).</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-1"></i>
+                            <span class="text-sm text-gray-300">Custom Length Cutting to fit your exact roof plan without wastage.</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-1"></i>
+                            <span class="text-sm text-gray-300">Over 8 Vibrant Fade-Resistant Colors to pick from.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-card p-6 rounded-2xl text-center">
+                        <i class="fa-solid fa-industry text-3xl text-brand-400 mb-3"></i>
+                        <h4 class="text-2xl font-black text-white">100%</h4>
+                        <p class="text-xs text-gray-400 mt-1">Factory Guaranteed</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl text-center">
+                        <i class="fa-solid fa-truck-ramp-box text-3xl text-brand-400 mb-3"></i>
+                        <h4 class="text-2xl font-black text-white">24-48 Hrs</h4>
+                        <p class="text-xs text-gray-400 mt-1">Countrywide Dispatch</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl text-center">
+                        <i class="fa-solid fa-users text-3xl text-brand-400 mb-3"></i>
+                        <h4 class="text-2xl font-black text-white">15,000+</h4>
+                        <p class="text-xs text-gray-400 mt-1">Happy Homeowners</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-2xl text-center">
+                        <i class="fa-solid fa-award text-3xl text-brand-400 mb-3"></i>
+                        <h4 class="text-2xl font-black text-white">KEBS</h4>
+                        <p class="text-xs text-gray-400 mt-1">Certified Standards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 glass-card p-8 rounded-2xl space-y-6">
+                <div>
+                    <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Contact Sales</span>
+                    <h2 class="text-3xl font-extrabold text-white mt-1">Talk To Our Experts</h2>
+                    <p class="text-gray-400 text-xs mt-2">Need a custom quotation or technical advice? Reach out now.</p>
+                </div>
+
+                <div class="space-y-4 text-sm">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-xl bg-gray-800 flex items-center justify-center text-brand-400">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-400">Call / WhatsApp Desk</p>
+                            <p class="font-bold text-white">+254 74596666 / +254 704316682</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-xl bg-gray-800 flex items-center justify-center text-brand-400">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-400">Email Inquiries</p>
+                            <p class="font-bold text-white">sales@pridemabati.co.ke</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 rounded-xl bg-gray-800 flex items-center justify-center text-brand-400">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-400">Factory & Main Showroom</p>
+                            <p class="font-bold text-white">Mombasa Road, Industrial Area, Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/254704316682?text=Hello%20Bread%20Mabati,%20I%20would%20like%20to%20inquire%20about%20roofing%20sheets." target="_blank" class="w-full py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold rounded-xl flex items-center justify-center space-x-2 transition-all">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Chat With Sales on WhatsApp</span>
+                </a>
+            </div>
+
+            <!-- Inquiry Form -->
+            <div class="lg:col-span-7 glass-card p-8 rounded-2xl">
+                <h3 class="text-xl font-bold text-white mb-6">Send Us A Message</h3>
+                <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-1">Your Full Name</label>
+                            <input type="text" required placeholder="John Doe" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-400">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 mb-1">Phone Number</label>
+                            <input type="tel" required placeholder="0700 000 000" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-400">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 mb-1">Building Location / County</label>
+                        <input type="text" required placeholder="e.g. Kiambu, Nakuru, Eldoret" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 mb-1">Inquiry / Roof Specifications</label>
+                        <textarea rows="4" required placeholder="Tell us about your roofing project length, preferred color, profile..." class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-400"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all">
+                        Send Direct Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black border-t border-gray-800 text-gray-400 text-xs py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-brand-400 text-black font-black flex items-center justify-center rounded-lg">B</div>
+                <span class="text-white font-bold text-base">pride MABATI</span>
+            </div>
+            <p>© 2026 pride Mabati Kenya Ltd. All Rights Reserved. Crafted for Maximum Durability.</p>
+            <div class="flex space-x-4 text-base">
+                <a href="#" class="hover:text-brand-400"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="hover:text-brand-400"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-brand-400"><i class="fa-brands fa-twitter"></i></a>
+                 <a href="#" class="hover:text-brand-400"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART SLIDE-OVER DRAWER -->
+    <div id="cartDrawer" class="fixed inset-0 z-50 overflow-hidden hidden" aria-labelledby="slide-over-title" role="dialog" aria-modal="true">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm transition-opacity" onclick="toggleCartDrawer()"></div>
+
+        <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
+            <div class="w-screen max-w-md bg-[#181818] border-l border-gray-800 text-gray-100 flex flex-col justify-between shadow-2xl">
+                <!-- Cart Header -->
+                <div class="p-6 border-b border-gray-800 flex items-center justify-between">
+                    <h2 class="text-lg font-bold text-white flex items-center">
+                        <i class="fa-solid fa-cart-shopping text-brand-400 mr-2"></i>
+                        Your Order Cart
+                    </h2>
+                    <button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-white p-2">
+                        <i class="fa-solid fa-xmark text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Cart Items List -->
+                <div class="p-6 overflow-y-auto flex-1 space-y-4" id="cartItemsList">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <!-- Cart Footer & Checkout -->
+                <div class="p-6 border-t border-gray-800 bg-gray-900/50 space-y-4">
+                    <div class="flex justify-between items-center text-sm">
+                        <span class="text-gray-400">Total Items:</span>
+                        <span id="cartTotalItems" class="font-bold text-white">0</span>
+                    </div>
+                    <div class="flex justify-between items-center text-base">
+                        <span class="text-gray-300 font-semibold">Estimated Total:</span>
+                        <span id="cartGrandTotal" class="text-xl font-black text-brand-400">KSh 0</span>
+                    </div>
+                    <button onclick="checkoutToWhatsApp()" class="w-full py-4 bg-green-600 hover:bg-green-500 text-white font-bold rounded-xl flex items-center justify-center space-x-2 transition-all shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Complete Order via WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT SIMULATED BACKEND ENGINE & INTERACTION LOGIC -->
+    <script>
+        // 1. DATA MODELS & SIMULATED ENCRYPTED PRICING BACKEND
+        const PRODUCTS_DATABASE = [
+            {
+                id: 'bm-box-01',
+                name: 'Box Profile Mabati',
+                category: 'box',
+                rawPricePerMeter: 470,
+                // Encrypted Price Representation (Base64 simulated hash)
+                encryptedPrice: 'S1NoIDEsMjUwIC8gbWV0ZXI=', 
+                image: 'https://images.unsplash.com/photo-1628744876497-eb30460be9f6?auto=format&fit=crop&w=600&q=80',
+                description: 'Classic box profile designed for maximum water runoff and modern sleek building finishes.',
+                popularGauge: 'Gauge 28 / Gauge 30'
+            },
+            {
+                id: 'bm-brick-02',
+                name: 'Brick Tile Roofing Sheet',
+                category: 'tile',
+                rawPricePerMeter: 550,
+                encryptedPrice: 'S1NoIDEsMzUwIC8gbWV0ZXI=',
+                image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80',
+                description: 'Elegant brick tile look giving your residential home an exclusive Mediterranean finish.',
+                popularGauge: 'Gauge 28'
+            },
+            {
+                id: 'bm-corr-03',
+                name: 'Corrugated Standard Sheet',
+                category: 'corrugated',
+                rawPricePerMeter: 470,
+                encryptedPrice: 'S1NoIDEsMTUwIC8gbWV0ZXI=',
+                image: 'https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=600&q=80',
+                description: 'High strength traditional wave profile suited for all general roofing and fencing needs.',
+                popularGauge: 'Gauge 30'
+            },
+            {
+                id: 'bm-vers-04',
+                name: 'Versatile Tile Profile',
+                category: 'tile',
+                rawPricePerMeter: 550,
+                encryptedPrice: 'S1NoIDEsNDAwIC8gbWV0ZXI=',
+                image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80',
+                description: 'Premium continuous tile profile combining strength with high-end luxury aesthetics.',
+                popularGauge: 'Gauge 28'
+            },
+            {
+                id: 'bm-ori-05',
+                name: 'Orientile Royal Profile',
+                category: 'tile',
+                rawPricePerMeter: 1450,
+                encryptedPrice: 'S1NoIDEsNDUwIC8gbWV0ZXI=',
+                image: 'https://images.unsplash.com/photo-1508873696983-2df515122519?auto=format&fit=crop&w=600&q=80',
+                description: 'Oriental style roof sheets engineered for executive homes and steep pitched roofs.',
+                popularGauge: 'Gauge 28'
+            }
+        ];
+
+        // State Management
+        let cart = [];
+        let isPriceEncrypted = true;
+
+        // On Page Load Initialization
+        window.onload = function() {
+            renderProducts(PRODUCTS_DATABASE);
+            initCalculatorListeners();
+            calculateRoofingEstimate();
+            loadCartFromStorage();
+        };
+
+        // 2. PRICE ENCRYPTION & DECRYPTION TOGGLE
+        function togglePriceEncryption() {
+            isPriceEncrypted = !isPriceEncrypted;
+            const lockIcon = document.getElementById('lockIcon');
+            const lockStatusText = document.getElementById('lockStatusText');
+
+            if (isPriceEncrypted) {
+                lockIcon.className = 'fa-solid fa-lock text-brand-400';
+                lockStatusText.innerText = 'Prices: Encrypted';
+            } else {
+                lockIcon.className = 'fa-solid fa-lock-open text-green-400';
+                lockStatusText.innerText = 'Prices: Unlocked';
+            }
+
+            renderProducts(PRODUCTS_DATABASE);
+            calculateRoofingEstimate();
+        }
+
+        // Base64 Decrypt helper
+        function decryptPrice(encodedString) {
+            try {
+                return atob(encodedString);
+            } catch (e) {
+                return "KSh 1,200 / meter";
+            }
+        }
+
+        // 3. RENDER PRODUCTS TO DOM
+        function renderProducts(items) {
+            const container = document.getElementById('productsGrid');
+            container.innerHTML = '';
+
+            items.forEach(product => {
+                const displayPrice = isPriceEncrypted 
+                    ? `<span class="encrypted-text bg-gray-800 text-brand-400 px-2 py-1 rounded text-xs border border-brand-400/20">🔒 [ENC-${btoa(product.rawPricePerMeter).substring(0,6)}]</span>`
+                    : `<span class="text-brand-400 font-bold text-lg">KSh ${product.rawPricePerMeter.toLocaleString()} <span class="text-xs text-gray-400 font-normal">/ meter</span></span>`;
+
+                const cardHtml = `
+                    <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="relative h-48 overflow-hidden">
+                                <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover">
+                                <span class="absolute top-3 right-3 bg-black/80 backdrop-blur-md text-brand-400 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border border-brand-400/30">
+                                    ${product.popularGauge}
+                                </span>
+                            </div>
+                            <div class="p-6 space-y-3">
+                                <h3 class="text-lg font-bold text-white">${product.name}</h3>
+                                <p class="text-xs text-gray-400 line-clamp-2">${product.description}</p>
+                                
+                                <!-- Color Selector -->
+                                <div>
+                                    <label class="text-[10px] uppercase tracking-wider text-gray-400 font-semibold block mb-1.5">Available Color Finish</label>
+                                    <div class="flex space-x-2">
+                                        <button class="w-6 h-6 rounded-full bg-stone-800 border-2 border-brand-400 focus:outline-none" title="Charcoal Grey"></button>
+                                        <button class="w-6 h-6 rounded-full bg-red-800 border border-gray-700 focus:outline-none" title="Tile Red"></button>
+                                        <button class="w-6 h-6 rounded-full bg-blue-900 border border-gray-700 focus:outline-none" title="Royal Blue"></button>
+                                        <button class="w-6 h-6 rounded-full bg-emerald-900 border border-gray-700 focus:outline-none" title="Forest Green"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6 pt-2 border-t border-gray-800/60 flex items-center justify-between mt-auto">
+                            <div>
+                                <span class="text-[10px] text-gray-400 block">Unit Rate:</span>
+                                ${displayPrice}
+                            </div>
+                            <button onclick="addToCart('${product.id}')" class="px-4 py-2.5 bg-brand-400 hover:bg-brand-300 text-black font-bold text-xs rounded-xl transition-all flex items-center space-x-1.5">
+                                <i class="fa-solid fa-plus"></i>
+                                <span>Add To Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += cardHtml;
+            });
+        }
+
+        // Product Filter
+        function filterProducts(category) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-400', 'text-black');
+                btn.classList.add('bg-gray-800', 'text-gray-300');
+            });
+            event.target.classList.remove('bg-gray-800', 'text-gray-300');
+            event.target.classList.add('bg-brand-400', 'text-black');
+
+            if(category === 'all') {
+                renderProducts(PRODUCTS_DATABASE);
+            } else {
+                const filtered = PRODUCTS_DATABASE.filter(p => p.category === category);
+                renderProducts(filtered);
+            }
+        }
+
+        // 4. ROOFING ESTIMATOR LOGIC
+        function initCalculatorListeners() {
+            document.getElementById('calcProfile').addEventListener('change', calculateRoofingEstimate);
+            document.getElementById('calcGauge').addEventListener('change', calculateRoofingEstimate);
+            document.getElementById('calcLength').addEventListener('input', calculateRoofingEstimate);
+            document.getElementById('calcQuantity').addEventListener('input', calculateRoofingEstimate);
+            document.getElementById('calcRidge').addEventListener('change', calculateRoofingEstimate);
+            document.getElementById('calcNails').addEventListener('change', calculateRoofingEstimate);
+        }
+
+        function calculateRoofingEstimate() {
+            const profileSelect = document.getElementById('calcProfile');
+            const baseMeterPrice = parseFloat(profileSelect.value);
+            const profileName = profileSelect.options[profileSelect.selectedIndex].getAttribute('data-name');
+            
+            const gaugeMultiplier = parseFloat(document.getElementById('calcGauge').value);
+            const sheetLength = parseFloat(document.getElementById('calcLength').value) || 1;
+            const quantity = parseInt(document.getElementById('calcQuantity').value) || 1;
+
+            const includeRidge = document.getElementById('calcRidge').checked;
+            const includeNails = document.getElementById('calcNails').checked;
+
+            const baseCost = baseMeterPrice * sheetLength * quantity * gaugeMultiplier;
+            let accessoryCost = 0;
+
+            if (includeRidge) accessoryCost += baseCost * 0.15;
+            if (includeNails) accessoryCost += baseCost * 0.05;
+
+            const total = Math.round(baseCost + accessoryCost);
+            const coverageArea = (sheetLength * 1.0 * quantity).toFixed(1);
+
+            document.getElementById('summaryProfile').innerText = profileName;
+            document.getElementById('summaryGauge').innerText = gaugeMultiplier > 1.1 ? 'Gauge 28 (Heavy Duty)' : 'Gauge 30 (Standard)';
+            document.getElementById('summaryArea').innerText = `${coverageArea} Sq. Meters`;
+            document.getElementById('summaryBasePrice').innerText = `KSh ${Math.round(baseCost).toLocaleString()}`;
+
+            const totalDisplay = document.getElementById('calcGrandTotal');
+            if (isPriceEncrypted) {
+                totalDisplay.innerHTML = `<span class="text-lg font-mono text-brand-300">🔒 KSh ***,*** (Encrypted)</span>`;
+                document.getElementById('priceEncryptedNotice').classList.remove('hidden');
+            } else {
+                totalDisplay.innerText = `KSh ${total.toLocaleString()}`;
+                document.getElementById('priceEncryptedNotice').classList.add('hidden');
+            }
+        }
+
+        function addCalculatedToCart() {
+            const profileSelect = document.getElementById('calcProfile');
+            const profileName = profileSelect.options[profileSelect.selectedIndex].getAttribute('data-name');
+            const baseMeterPrice = parseFloat(profileSelect.value);
+            const gaugeVal = document.getElementById('calcGauge').value;
+            const length = parseFloat(document.getElementById('calcLength').value) || 1;
+            const quantity = parseInt(document.getElementById('calcQuantity').value) || 1;
+
+            const item = {
+                id: 'calc-' + Date.now(),
+                name: `${profileName} (${length}m custom length)`,
+                price: Math.round(baseMeterPrice * length * parseFloat(gaugeVal)),
+                quantity: quantity,
+                gauge: gaugeVal > 1.1 ? 'Gauge 28' : 'Gauge 30'
+            };
+
+            cart.push(item);
+            saveCartAndRefresh();
+            toggleCartDrawer();
+        }
+
+        // 5. CART ENGINE
+        function addToCart(productId) {
+            const product = PRODUCTS_DATABASE.find(p => p.id === productId);
+            if (!product) return;
+
+            const existingIndex = cart.findIndex(item => item.productId === productId);
+            if (existingIndex > -1) {
+                cart[existingIndex].quantity += 1;
+            } else {
+                cart.push({
+                    id: 'item-' + Date.now(),
+                    productId: product.id,
+                    name: product.name,
+                    price: product.rawPricePerMeter * 3, // Default 3 meter sheet calculation
+                    quantity: 1,
+                    gauge: 'Gauge 28'
+                });
+            }
+
+            saveCartAndRefresh();
+            toggleCartDrawer();
+        }
+
+        function removeFromCart(cartItemId) {
+            cart = cart.filter(item => item.id !== cartItemId);
+            saveCartAndRefresh();
+        }
+
+        function updateCartQty(cartItemId, change) {
+            const item = cart.find(i => i.id === cartItemId);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    removeFromCart(cartItemId);
+                } else {
+                    saveCartAndRefresh();
+                }
+            }
+        }
+
+        function saveCartAndRefresh() {
+            localStorage.setItem('bread_mabati_cart', JSON.stringify(cart));
+            updateCartUI();
+        }
+
+        function loadCartFromStorage() {
+            const stored = localStorage.getItem('bread_mabati_cart');
+            if (stored) {
+                try {
+                    cart = JSON.parse(stored);
+                } catch(e) {
+                    cart = [];
+                }
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cartBadge');
+            const totalCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+            if (totalCount > 0) {
+                badge.innerText = totalCount;
+                badge.classList.remove('hidden');
+            } else {
+                badge.classList.add('hidden');
+            }
+
+            const listContainer = document.getElementById('cartItemsList');
+            listContainer.innerHTML = '';
+
+            let grandTotal = 0;
+
+            if (cart.length === 0) {
+                listContainer.innerHTML = `
+                    <div class="text-center py-12 text-gray-500 space-y-3">
+                        <i class="fa-solid fa-cart-flatbed text-4xl"></i>
+                        <p class="text-sm">Your order cart is currently empty.</p>
+                    </div>
+                `;
+            } else {
+                cart.forEach(item => {
+                    const itemTotal = item.price * item.quantity;
+                    grandTotal += itemTotal;
+
+                    listContainer.innerHTML += `
+                        <div class="glass-card p-4 rounded-xl flex justify-between items-center">
+                            <div>
+                                <h4 class="text-sm font-bold text-white">${item.name}</h4>
+                                <span class="text-xs text-gray-400 block">${item.gauge}</span>
+                                <span class="text-xs text-brand-400 font-semibold">KSh ${item.price.toLocaleString()} / sheet</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="flex items-center bg-gray-900 border border-gray-700 rounded-lg">
+                                    <button onclick="updateCartQty('${item.id}', -1)" class="px-2 py-1 text-gray-400 hover:text-white">-</button>
+                                    <span class="px-2 text-xs font-bold text-white">${item.quantity}</span>
+                                    <button onclick="updateCartQty('${item.id}', 1)" class="px-2 py-1 text-gray-400 hover:text-white">+</button>
+                                </div>
+                                <button onclick="removeFromCart('${item.id}')" class="text-red-400 hover:text-red-300 p-1">
+                                    <i class="fa-solid fa-trash-can text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+
+            document.getElementById('cartTotalItems').innerText = totalCount;
+            document.getElementById('cartGrandTotal').innerText = isPriceEncrypted && grandTotal > 0
+                ? "🔒 Encrypted" 
+                : `KSh ${grandTotal.toLocaleString()}`;
+        }
+
+        function toggleCartDrawer() {
+            const drawer = document.getElementById('cartDrawer');
+            drawer.classList.toggle('hidden');
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // 6. WHATSAPP DIRECT ORDER GENERATOR
+        function checkoutToWhatsApp() {
+            if (cart.length === 0) {
+                alert('Please add at least one roofing product to your cart first.');
+                return;
+            }
+
+            let message = "Hello Bread Mabati Sales Team, I would like to place an order:\n\n";
+            let total = 0;
+
+            cart.forEach((item, idx) => {
+                const subtotal = item.price * item.quantity;
+                total += subtotal;
+                message += `${idx + 1}. ${item.name} - ${item.quantity} sheets (${item.gauge}) @ KSh ${item.price.toLocaleString()} = KSh ${subtotal.toLocaleString()}\n`;
+            });
+
+            message += `\nEstimated Grand Total: KSh ${total.toLocaleString()}`;
+            message += `\n\nPlease send me a formal proforma invoice and payment details.`;
+
+            const encodedURL = `https://wa.me/254700000000?text=${encodeURIComponent(message)}`;
+            window.open(encodedURL, '_blank');
+        }
+
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            alert('Thank you! Your inquiry has been submitted to the Bread Mabati factory sales desk. An agent will contact you shortly.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>

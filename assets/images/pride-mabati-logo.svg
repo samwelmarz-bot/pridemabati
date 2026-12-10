@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-labelledby="title">
+  <title id="title">Pride Mabati logo</title>
+  <rect width="120" height="100" rx="12" fill="#fff"/>
+  <path d="M12 48 60 14l48 34H92L60 26 28 48z" fill="#f04b00"/>
+  <path d="M34 47v39h52V47L60 29z" fill="#2d2d2d"/>
+  <path d="M49 58h8v8h-8zm14 0h8v8h-8zm-14 14h8v8h-8zm14 0h8v8h-8z" fill="#fff"/>
+</svg>
