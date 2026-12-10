@@ -4,175 +4,165 @@
 
 <head>
 
-    <meta charset="UTF-8">
+    <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Pride Mabati - Premium Roofing Solutions & Accessories</title>
+    <title>Pride Mabati - Premium Roofing Solutions & Accessories</title>
+    <meta name="description" content="Explore Pride Mabati roofing sheets, tiles, accessories and projects. Calculate roofing estimates and contact our Ruiru sales team.">
+    <meta name="theme-color" content="#141414">
 
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS -->
 
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- FontAwesome Icons -->
+    <!-- FontAwesome Icons -->
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts -->
 
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <script>
+    <script>
 
-        tailwind.config = {
+        tailwind.config = {
 
-            theme: {
+            theme: {
 
-                extend: {
+                extend: {
 
-                    colors: {
+                    colors: {
 
-                        brand: {
+                        brand: {
 
-                            50: '#fffbe6',
+                            50: '#fffbe6',
 
-                            100: '#fff3b0',
+                            100: '#fff3b0',
 
-                            300: '#ff8a50',
+                            300: '#ff8a50',
 
-                            400: '#f04b00',
+                            400: '#f04b00',
 
-                            500: '#d94300',
+                            500: '#d94300',
 
-                            600: '#b93800',
+                            600: '#b93800',
 
-                            700: '#8f2c00',
+                            700: '#8f2c00',
 
-                            dark: '#141414',
+                            dark: '#141414',
 
-                            surface: '#1c1c1c',
+                            surface: '#1c1c1c',
 
-                            card: '#242424'
+                            card: '#242424'
 
-                        }
+                        }
 
-                    },
+                    },
 
-                    fontFamily: {
+                    fontFamily: {
 
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
 
-                    }
+                    }
 
-                }
+                }
 
-            }
+            }
 
-        }
+        }
 
-    </script>
+    </script>
 
-    <style>
+    <style>
 
-        body {
+        body {
 
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Plus Jakarta Sans', sans-serif;
 
-            background-color: #0d0d0d;
+            background-color: #0d0d0d;
 
-            color: #f3f4f6;
+            color: #f3f4f6;
 
-            overflow-x: hidden;
+            overflow-x: hidden;
 
-        }
+        }
 
+        .text-gradient-yellow {
 
+            background: linear-gradient(135deg, #ff8a50 0%, #f04b00 100%);
 
-        .text-gradient-yellow {
+            -webkit-background-clip: text;
 
-            background: linear-gradient(135deg, #ff8a50 0%, #f04b00 100%);
+            -webkit-text-fill-color: transparent;
 
-            -webkit-background-clip: text;
+        }
 
-            -webkit-text-fill-color: transparent;
+        .glass-panel {
 
-        }
+            background: rgba(30, 30, 30, 0.85);
 
+            backdrop-filter: blur(12px);
 
+            border: 1px solid rgba(255, 255, 255, 0.08);
 
-        .glass-panel {
+        }
 
-            background: rgba(30, 30, 30, 0.85);
+        .glass-card {
 
-            backdrop-filter: blur(12px);
+            background: rgba(36, 36, 36, 0.8);
 
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.05);
 
-        }
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
+        }
 
+        .glass-card:hover {
 
-        .glass-card {
+            border-color: rgba(240, 75, 0, 0.45);
 
-            background: rgba(36, 36, 36, 0.8);
+            transform: translateY(-4px);
 
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 12px 24px -10px rgba(240, 75, 0, 0.16);
 
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
 
-        }
+        ::-webkit-scrollbar {
 
+            width: 8px;
 
+        }
 
-        .glass-card:hover {
+        ::-webkit-scrollbar-track {
 
-            border-color: rgba(240, 75, 0, 0.45);
+            background: #141414;
 
-            transform: translateY(-4px);
+        }
 
-            box-shadow: 0 12px 24px -10px rgba(240, 75, 0, 0.16);
+        ::-webkit-scrollbar-thumb {
 
-        }
+            background: #333;
 
+            border-radius: 4px;
 
+        }
 
-        ::-webkit-scrollbar {
+        ::-webkit-scrollbar-thumb:hover {
 
-            width: 8px;
+            background: #f04b00;
 
-        }
+        }
 
-        ::-webkit-scrollbar-track {
+        .encrypted-text {
 
-            background: #141414;
+            font-family: monospace;
 
-        }
+            letter-spacing: 2px;
 
-        ::-webkit-scrollbar-thumb {
+        }
 
-            background: #333;
-
-            border-radius: 4px;
-
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-
-            background: #f04b00;
-
-        }
-
-
-
-        .encrypted-text {
-
-            font-family: monospace;
-
-            letter-spacing: 2px;
-
-        }
-
-    .colour-swatch { flex: 0 0 auto; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease; }
+    .colour-swatch { flex: 0 0 auto; cursor: pointer; transition: transform .15s ease, box-shadow .15s ease; }
         .colour-swatch:hover { transform: scale(1.12); }
         .colour-swatch:focus-visible { outline: 2px solid #f04b00; outline-offset: 3px; }
     </style>
@@ -181,780 +171,695 @@
 
 <body class="bg-[#0f0f0f] text-gray-100 antialiased selection:bg-brand-400 selection:text-black">
 
+    <!-- TOP ANNOUNCEMENT BAR -->
 
+    <div class="bg-brand-400 text-black font-semibold text-xs md:text-sm py-2 px-4 text-center z-50 relative">
 
-    <!-- TOP ANNOUNCEMENT BAR -->
+        <div class="container mx-auto flex justify-between items-center">
 
-    <div class="bg-brand-400 text-black font-semibold text-xs md:text-sm py-2 px-4 text-center z-50 relative">
+            <span class="hidden md:inline"><i class="fa-solid fa-truck-fast mr-2"></i> Free Countrywide Delivery on Orders Above KSh 50,000</span>
 
-        <div class="container mx-auto flex justify-between items-center">
+            <span class="md:hidden"><i class="fa-solid fa-truck-fast mr-1"></i> Fast Delivery Countrywide!</span>
 
-            <span class="hidden md:inline"><i class="fa-solid fa-truck-fast mr-2"></i> Free Countrywide Delivery on Orders Above KSh 50,000</span>
+            <div class="flex items-center space-x-4 text-xs">
 
-            <span class="md:hidden"><i class="fa-solid fa-truck-fast mr-1"></i> Fast Delivery Countrywide!</span>
+                <a href="tel:+254704316682" class="hover:underline flex items-center"><i class="fa-solid fa-phone mr-1"></i> 0704316682</a>
 
-            <div class="flex items-center space-x-4 text-xs">
+                <span class="hidden sm:inline">|</span>
 
-                <a href="tel:+254704316682" class="hover:underline flex items-center"><i class="fa-solid fa-phone mr-1"></i> 0704316682</a>
+                <a href="https://wa.me/254704316682" target="_blank" class="hover:underline hidden sm:flex items-center"><i class="fa-brands fa-whatsapp mr-1 text-green-800"></i> WhatsApp Sales</a>
 
-                <span class="hidden sm:inline">|</span>
+            </div>
 
-                <a href="https://wa.me/254704316682" target="_blank" class="hover:underline hidden sm:flex items-center"><i class="fa-brands fa-whatsapp mr-1 text-green-800"></i> WhatsApp Sales</a>
+        </div>
 
-            </div>
+    </div>
 
-        </div>
+    <!-- MAIN NAVBAR -->
 
-    </div>
+    <nav class="sticky top-0 z-40 glass-panel border-b border-gray-800/80">
 
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
+            <div class="flex items-center justify-between h-20">
 
-    <!-- MAIN NAVBAR -->
+                <!-- Logo & Brand -->
 
-    <nav class="sticky top-0 z-40 glass-panel border-b border-gray-800/80">
+                <a href="#" class="flex items-center space-x-3 group">
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <div class="flex items-center justify-between h-20">
-
-                <!-- Logo & Brand -->
-
-                <a href="#" class="flex items-center space-x-3 group">
-
-                    <img src="assets/images/pride-mabati-logo.svg" alt="Pride Mabati logo" class="h-12 w-16 object-contain rounded-lg bg-white p-1">
+                    <img src="assets/images/pride-mabati-logo.svg" alt="Pride Mabati logo" class="h-12 w-16 object-contain rounded-lg bg-white p-1">
                     <div class="flex flex-col">
 
-                        <span class="text-xl font-extrabold tracking-tight text-white flex items-center leading-none">
+                        <span class="text-xl font-extrabold tracking-tight text-white flex items-center leading-none">
 
-                            PRIDE <span class="text-brand-400 ml-1.5">MABATI</span>
+                            PRIDE <span class="text-brand-400 ml-1.5">MABATI</span>
 
-                        </span>
+                        </span>
 
-                        <span class="text-[9px] text-gray-400 tracking-widest uppercase font-semibold mt-1">Premium Roofing Solutions</span>
+                        <span class="text-[9px] text-gray-400 tracking-widest uppercase font-semibold mt-1">Premium Roofing Solutions</span>
 
-                    </div>
+                    </div>
 
-                </a>
+                </a>
 
+                <!-- Desktop Nav Links -->
 
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
 
-                <!-- Desktop Nav Links -->
+                    <a href="#home" class="hover:text-brand-400 transition-colors">Home</a>
 
-                <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                    <a href="#products" class="hover:text-brand-400 transition-colors">Catalogue</a>
 
-                    <a href="#home" class="hover:text-brand-400 transition-colors">Home</a>
+                    <a href="#calculator" class="hover:text-brand-400 transition-colors flex items-center"><i class="fa-solid fa-calculator text-brand-400 mr-1.5"></i> Estimator</a>
 
-                    <a href="#products" class="hover:text-brand-400 transition-colors">Catalogue</a>
+                    <a href="#how-to-order" class="hover:text-brand-400 transition-colors">How to Order</a>
 
-                    <a href="#calculator" class="hover:text-brand-400 transition-colors flex items-center"><i class="fa-solid fa-calculator text-brand-400 mr-1.5"></i> Estimator</a>
+                    <a href="#gallery" class="hover:text-brand-400 transition-colors">Projects</a>
 
-                    <a href="#how-to-order" class="hover:text-brand-400 transition-colors">How to Order</a>
+                    <a href="#about" class="hover:text-brand-400 transition-colors">About Us</a>
+                    <a href="#contact" class="hover:text-brand-400 transition-colors">Contact</a>
 
-                    <a href="#gallery" class="hover:text-brand-400 transition-colors">Projects</a>
+                </div>
 
-                    <a href="#about" class="hover:text-brand-400 transition-colors">About Us</a>
+                <!-- Header Actions -->
 
-                </div>
+                <div class="flex items-center space-x-4">
 
+                    <button id="priceToggleBtn" onclick="togglePriceEncryption()" title="Toggle Price Encryption" aria-label="Toggle price visibility" aria-pressed="false" class="px-3 py-2 rounded-lg bg-gray-800/80 hover:bg-gray-700 text-xs font-mono text-gray-300 border border-gray-700 flex items-center space-x-2 transition-all">
 
+                        <i id="lockIcon" class="fa-solid fa-lock text-brand-400"></i>
 
-                <!-- Header Actions -->
+                        <span id="lockStatusText" class="hidden sm:inline">Prices: Encrypted</span>
 
-                <div class="flex items-center space-x-4">
+                    </button>
 
-                    <button id="priceToggleBtn" onclick="togglePriceEncryption()" title="Toggle Price Encryption" class="px-3 py-2 rounded-lg bg-gray-800/80 hover:bg-gray-700 text-xs font-mono text-gray-300 border border-gray-700 flex items-center space-x-2 transition-all">
+                    <button onclick="toggleCartDrawer()" aria-label="Open order cart" class="relative p-2.5 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gray-700 text-gray-200 transition-all flex items-center">
 
-                        <i id="lockIcon" class="fa-solid fa-lock text-brand-400"></i>
+                        <i class="fa-solid fa-cart-shopping text-lg text-brand-400"></i>
 
-                        <span id="lockStatusText" class="hidden sm:inline">Prices: Encrypted</span>
+                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 bg-brand-400 text-black text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center hidden">0</span>
 
-                    </button>
+                    </button>
 
+                    <button onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white">
 
+                        <i class="fa-solid fa-bars text-xl"></i>
 
-                    <button onclick="toggleCartDrawer()" class="relative p-2.5 rounded-xl bg-gray-800 hover:bg-gray-700 border border-gray-700 text-gray-200 transition-all flex items-center">
+                    </button>
 
-                        <i class="fa-solid fa-cart-shopping text-lg text-brand-400"></i>
+                </div>
 
-                        <span id="cartBadge" class="absolute -top-1.5 -right-1.5 bg-brand-400 text-black text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center hidden">0</span>
+            </div>
 
-                    </button>
+        </div>
 
+        <!-- Mobile Navigation Menu -->
 
+        <div id="mobileMenu" hidden class="hidden md:hidden glass-panel border-b border-gray-800 px-4 pt-2 pb-4 space-y-3">
 
-                    <button onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white">
+            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Home</a>
 
-                        <i class="fa-solid fa-bars text-xl"></i>
+            <a href="#products" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Full Catalogue</a>
 
-                    </button>
+            <a href="#calculator" onclick="toggleMobileMenu()" class="block py-2 text-brand-400 font-semibold"><i class="fa-solid fa-calculator mr-2"></i> Estimator</a>
 
-                </div>
+            <a href="#how-to-order" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">How to Order</a>
 
-            </div>
+            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Projects Gallery</a>
 
-        </div>
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">About Factory</a>
 
+            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Contact Us</a>
 
+        </div>
 
-        <!-- Mobile Navigation Menu -->
+    </nav>
 
-        <div id="mobileMenu" class="hidden md:hidden glass-panel border-b border-gray-800 px-4 pt-2 pb-4 space-y-3">
+    <!-- HERO SECTION -->
 
-            <a href="#home" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Home</a>
+    <section id="home" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
 
-            <a href="#products" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Full Catalogue</a>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-            <a href="#calculator" onclick="toggleMobileMenu()" class="block py-2 text-brand-400 font-semibold"><i class="fa-solid fa-calculator mr-2"></i> Estimator</a>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
 
-            <a href="#how-to-order" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">How to Order</a>
+                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
 
-            <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Projects Gallery</a>
+                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-brand-400/10 border border-brand-400/30 text-brand-400 text-xs md:text-sm font-semibold">
 
-            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">About Factory</a>
+                        <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
 
-            <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-gray-300 hover:text-brand-400">Contact Us</a>
+                        <span>Mobile Plaza, Thika Road, Ruiru</span>
 
-        </div>
+                    </div>
 
-    </nav>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
 
+                        Official Customer Catalogue & <span class="text-gradient-yellow">Roofing Solutions</span>
 
+                    </h1>
 
-    <!-- HERO SECTION -->
+                    <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
 
-    <section id="home" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+                        Explore factory-direct Roman, Zeeh, Brick Tiles, Box Profiles, Corrugated sheets (including G32 Grey rejects), Ridges, Valleys, and Hardware.
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    </p>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
 
-                <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+                        <a href="#products" class="w-full sm:w-auto px-8 py-4 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl shadow-lg transition-all flex items-center justify-center space-x-2">
 
-                    <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-brand-400/10 border border-brand-400/30 text-brand-400 text-xs md:text-sm font-semibold">
+                            <span>Browse Full Catalogue</span>
 
-                        <span class="w-2 h-2 rounded-full bg-brand-400 animate-ping"></span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
 
-                        <span>Mobile Plaza, Thika Road, Ruiru</span>
+                        </a>
 
-                    </div>
+                        <a href="#calculator" class="w-full sm:w-auto px-8 py-4 bg-gray-800 hover:bg-gray-700 text-white font-semibold rounded-xl border border-gray-700 transition-all flex items-center justify-center space-x-2">
 
+                            <i class="fa-solid fa-calculator text-brand-400"></i>
 
+                            <span>Price Estimator</span>
 
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
+                        </a>
 
-                        Official Customer Catalogue & <span class="text-gradient-yellow">Roofing Solutions</span>
+                    </div>
 
-                    </h1>
+                </div>
 
+                <div class="lg:col-span-5 relative">
 
-
-                    <p class="text-gray-400 text-base md:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-
-                        Explore factory-direct Roman, Zeeh, Brick Tiles, Box Profiles, Corrugated sheets (including G32 Grey rejects), Ridges, Valleys, and Hardware.
-
-                    </p>
-
-
-
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-
-                        <a href="#products" class="w-full sm:w-auto px-8 py-4 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl shadow-lg transition-all flex items-center justify-center space-x-2">
-
-                            <span>Browse Full Catalogue</span>
-
-                            <i class="fa-solid fa-arrow-right text-sm"></i>
-
-                        </a>
-
-                        <a href="#calculator" class="w-full sm:w-auto px-8 py-4 bg-gray-800 hover:bg-gray-700 text-white font-semibold rounded-xl border border-gray-700 transition-all flex items-center justify-center space-x-2">
-
-                            <i class="fa-solid fa-calculator text-brand-400"></i>
-
-                            <span>Price Estimator</span>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-
-                <div class="lg:col-span-5 relative">
-
-                    <div class="glass-card rounded-2xl overflow-hidden p-2 border border-gray-700">
+                    <div class="glass-card rounded-2xl overflow-hidden p-2 border border-gray-700">
 
 <img src="assets/images/products/pride-mabati-finish.jpg" alt="Pride Mabati Modern Roof" class="w-full h-[360px] object-cover rounded-xl">
 
-                        <div class="p-4 bg-gray-900/90 rounded-b-xl border-t border-gray-800 flex justify-between items-center text-xs">
+                        <div class="p-4 bg-gray-900/90 rounded-b-xl border-t border-gray-800 flex justify-between items-center text-xs">
 
-                            <span class="text-gray-300"><i class="fa-solid fa-location-dot text-brand-400 mr-1"></i> Ruiru, Thika Road</span>
+                            <span class="text-gray-300"><i class="fa-solid fa-location-dot text-brand-400 mr-1"></i> Ruiru, Thika Road</span>
 
-                            <span class="text-brand-400 font-bold"><i class="fa-solid fa-phone mr-1"></i> 0704316682</span>
+                            <span class="text-brand-400 font-bold"><i class="fa-solid fa-phone mr-1"></i> 0704316682</span>
 
-                        </div>
+                        </div>
 
-                    </div>
+                    </div>
 
-                </div>
+                </div>
 
-            </div>
+            </div>
 
-        </div>
+        </div>
 
-    </section>
+    </section>
 
+    <!-- LIVE ROOFING CALCULATOR SECTION -->
 
+    <section id="calculator" class="py-16 bg-brand-surface/60 border-y border-gray-800">
 
-    <!-- LIVE ROOFING CALCULATOR SECTION -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-    <section id="calculator" class="py-16 bg-brand-surface/60 border-y border-gray-800">
+            <div class="text-center max-w-3xl mx-auto mb-12">
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Smart Tool</span>
 
-            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Interactive Roofing Sheet Calculator</h2>
 
-                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Smart Tool</span>
+                <p class="text-gray-400 text-sm mt-2">Select any profile, gauge, or finish from the official catalogue to compute your total investment.</p>
 
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Interactive Roofing Sheet Calculator</h2>
+            </div>
 
-                <p class="text-gray-400 text-sm mt-2">Select any profile, gauge, or finish from the official catalogue to compute your total investment.</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
-            </div>
+                <div class="lg:col-span-7 glass-card p-6 md:p-8 rounded-2xl space-y-6">
 
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
+                        <div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Select Catalogue Profile</label>
 
-                <div class="lg:col-span-7 glass-card p-6 md:p-8 rounded-2xl space-y-6">
+                            <select id="calcProfile" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <!-- Populated dynamically by JS matching catalogue -->
 
-                        <div>
+                            </select>
 
-                            <label class="block text-xs font-semibold text-gray-300 mb-2">Select Catalogue Profile</label>
+                        </div>
 
-                            <select id="calcProfile" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                        <div>
 
-                                <!-- Populated dynamically by JS matching catalogue -->
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Sheet Length (Meters)</label>
 
-                            </select>
+                            <input type="number" id="calcLength" value="3.0" min="1" max="12" step="0.5" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
 
-                        </div>
+                        </div>
 
+                    </div>
 
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 
-                        <div>
+                        <div>
 
-                            <label class="block text-xs font-semibold text-gray-300 mb-2">Sheet Length (Meters)</label>
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Total Number of Sheets</label>
 
-                            <input type="number" id="calcLength" value="3.0" min="1" max="12" step="0.5" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                            <input type="number" id="calcQuantity" value="20" min="1" max="1000" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
 
-                        </div>
+                        </div>
 
-                    </div>
+                        <div>
 
+                            <label class="block text-xs font-semibold text-gray-300 mb-2">Include Accessories</label>
 
+                            <div class="space-y-2">
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <label class="flex items-center space-x-2 bg-gray-900 p-2.5 rounded-lg border border-gray-800 text-xs cursor-pointer">
 
-                        <div>
+                                    <input type="checkbox" id="calcRidge" class="rounded bg-gray-800 text-brand-400">
 
-                            <label class="block text-xs font-semibold text-gray-300 mb-2">Total Number of Sheets</label>
+                                    <span>Ridge Cap Roll Top Matte G28 (+KSh 700/pc)</span>
 
-                            <input type="number" id="calcQuantity" value="20" min="1" max="1000" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-400 text-sm">
+                                </label>
 
-                        </div>
+                                <label class="flex items-center space-x-2 bg-gray-900 p-2.5 rounded-lg border border-gray-800 text-xs cursor-pointer">
 
+                                    <input type="checkbox" id="calcNails" class="rounded bg-gray-800 text-brand-400">
 
+                                    <span>Roofing Nails 1KG (+KSh 250)</span>
 
-                        <div>
+                                </label>
 
-                            <label class="block text-xs font-semibold text-gray-300 mb-2">Include Accessories</label>
+                            </div>
 
-                            <div class="space-y-2">
+                        </div>
 
-                                <label class="flex items-center space-x-2 bg-gray-900 p-2.5 rounded-lg border border-gray-800 text-xs cursor-pointer">
+                    </div>
 
-                                    <input type="checkbox" id="calcRidge" class="rounded bg-gray-800 text-brand-400">
+                </div>
 
-                                    <span>Ridge Cap Roll Top Matte G28 (+KSh 700/pc)</span>
+                <div class="lg:col-span-5 glass-card p-6 md:p-8 rounded-2xl border-l-4 border-l-brand-400 flex flex-col justify-between">
 
-                                </label>
+                    <div>
 
-                                <label class="flex items-center space-x-2 bg-gray-900 p-2.5 rounded-lg border border-gray-800 text-xs cursor-pointer">
+                        <h3 class="text-xl font-bold text-white mb-4 border-b border-gray-800 pb-3">Estimate Summary</h3>
 
-                                    <input type="checkbox" id="calcNails" class="rounded bg-gray-800 text-brand-400">
+                        <div class="space-y-3 text-sm">
 
-                                    <span>Roofing Nails 1KG (+KSh 250)</span>
+                            <div class="flex justify-between text-gray-400">
 
-                                </label>
+                                <span>Selected Product:</span>
 
-                            </div>
+                                <span id="summaryProfile" class="font-semibold text-white">Roman Tile Matte (G28)</span>
 
-                        </div>
+                            </div>
 
-                    </div>
+                            <div class="flex justify-between text-gray-400">
 
-                </div>
+                                <span>Total Length / Coverage:</span>
 
+                                <span id="summaryArea" class="font-semibold text-white">60.0 Meters</span>
 
+                            </div>
 
-                <div class="lg:col-span-5 glass-card p-6 md:p-8 rounded-2xl border-l-4 border-l-brand-400 flex flex-col justify-between">
+                            <div class="flex justify-between text-gray-400">
 
-                    <div>
+                                <span>Catalogue Rate:</span>
 
-                        <h3 class="text-xl font-bold text-white mb-4 border-b border-gray-800 pb-3">Estimate Summary</h3>
+                                <span id="summaryBasePrice" class="font-semibold text-white">KSh 680 / meter</span>
 
+                            </div>
 
+                        </div>
 
-                        <div class="space-y-3 text-sm">
+                        <div class="my-6 p-4 rounded-xl bg-gray-900/90 border border-brand-400/30 text-center">
 
-                            <div class="flex justify-between text-gray-400">
+                            <span class="text-xs text-gray-400 block mb-1">Estimated Total Investment</span>
 
-                                <span>Selected Product:</span>
+                            <div id="calcGrandTotal" class="text-3xl font-black text-brand-400">KSh 40,800</div>
 
-                                <span id="summaryProfile" class="font-semibold text-white">Roman Tile Matte (G28)</span>
+                            <span id="priceEncryptedNotice" class="text-[10px] text-gray-400 mt-1 block hidden">(Price encryption active. Toggle lock button above to view.)</span>
 
-                            </div>
+                        </div>
 
-                            <div class="flex justify-between text-gray-400">
+                    </div>
 
-                                <span>Total Length / Coverage:</span>
+                    <button onclick="addCalculatedToCart()" class="w-full py-3.5 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all flex items-center justify-center space-x-2">
 
-                                <span id="summaryArea" class="font-semibold text-white">60.0 Meters</span>
+                        <i class="fa-solid fa-cart-plus"></i>
 
-                            </div>
+                        <span>Add Calculated Items to Cart</span>
 
-                            <div class="flex justify-between text-gray-400">
+                    </button>
 
-                                <span>Catalogue Rate:</span>
+                </div>
 
-                                <span id="summaryBasePrice" class="font-semibold text-white">KSh 680 / meter</span>
+            </div>
 
-                            </div>
+        </div>
 
-                        </div>
+    </section>
 
+    <!-- PRODUCTS CATALOGUE SECTION -->
 
+    <section id="products" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-                        <div class="my-6 p-4 rounded-xl bg-gray-900/90 border border-brand-400/30 text-center">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
 
-                            <span class="text-xs text-gray-400 block mb-1">Estimated Total Investment</span>
+            <div>
 
-                            <div id="calcGrandTotal" class="text-3xl font-black text-brand-400">KSh 40,800</div>
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Official Price List</span>
 
-                            <span id="priceEncryptedNotice" class="text-[10px] text-gray-400 mt-1 block hidden">(Price encryption active. Toggle lock button above to view.)</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Customer Catalogue Database</h2>
 
-                        </div>
+                <p class="text-gray-400 text-sm mt-1">Browse all catalogue profiles, finishes, gauges, and accessories with web pictures.</p>
 
-                    </div>
+            </div>
 
+            <div class="mt-6 md:mt-0 flex flex-wrap gap-2" id="filterContainer">
 
+                <button onclick="filterProducts('all')" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-brand-400 text-black">All Items</button>
 
-                    <button onclick="addCalculatedToCart()" class="w-full py-3.5 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all flex items-center justify-center space-x-2">
+                <button onclick="filterProducts('tiles')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">1. Premium Tiles</button>
 
-                        <i class="fa-solid fa-cart-plus"></i>
+                <button onclick="filterProducts('box_corrugated')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">2. Box & Corrugated</button>
 
-                        <span>Add Calculated Items to Cart</span>
+                <button onclick="filterProducts('accessories')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">3. Ridges, Valleys & Hardware</button>
 
-                    </button>
+            </div>
 
-                </div>
+        </div>
 
-            </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="productsGrid">
 
-        </div>
+            <!-- Dynamically populated via JS -->
 
-    </section>
+        </div>
 
+    </section>
 
+    <!-- HOW TO ORDER -->
 
-    <!-- PRODUCTS CATALOGUE SECTION -->
+    <section id="how-to-order" class="py-20 bg-brand-surface border-y border-gray-800">
 
-    <section id="products" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+            <div class="text-center max-w-2xl mx-auto mb-16">
 
-            <div>
+                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Simple Process</span>
 
-                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Official Price List</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">How To Order From Pride Mabati</h2>
 
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Customer Catalogue Database</h2>
+            </div>
 
-                <p class="text-gray-400 text-sm mt-1">Browse all catalogue profiles, finishes, gauges, and accessories with web pictures.</p>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
 
-            </div>
+                <div class="glass-card p-6 rounded-2xl text-center">
 
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">1</div>
 
+                    <h3 class="text-xl font-bold text-white mb-2">Choose Profile & Gauge</h3>
 
-            <div class="mt-6 md:mt-0 flex flex-wrap gap-2" id="filterContainer">
+                    <p class="text-gray-400 text-xs">Select Gauge 28, 30, or G32 Reject Grey sheets from our catalogue.</p>
 
-                <button onclick="filterProducts('all')" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-brand-400 text-black">All Items</button>
+                </div>
 
-                <button onclick="filterProducts('tiles')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">1. Premium Tiles</button>
+                <div class="glass-card p-6 rounded-2xl text-center">
 
-                <button onclick="filterProducts('box_corrugated')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">2. Box & Corrugated</button>
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">2</div>
 
-                <button onclick="filterProducts('accessories')" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-gray-800 text-gray-300 hover:bg-gray-700">3. Ridges, Valleys & Hardware</button>
+                    <h3 class="text-xl font-bold text-white mb-2">Estimate or Cart</h3>
 
-            </div>
+                    <p class="text-gray-400 text-xs">Add items or use our automated calculator to compile your list.</p>
 
-        </div>
+                </div>
 
+                <div class="glass-card p-6 rounded-2xl text-center">
 
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">3</div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="productsGrid">
+                    <h3 class="text-xl font-bold text-white mb-2">WhatsApp Order</h3>
 
-            <!-- Dynamically populated via JS -->
+                    <p class="text-gray-400 text-xs">Instantly transfer your cart list to our Ruiru sales desk via WhatsApp.</p>
 
-        </div>
+                </div>
 
-    </section>
+                <div class="glass-card p-6 rounded-2xl text-center">
 
+                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">4</div>
 
+                    <h3 class="text-xl font-bold text-white mb-2">Fast Dispatch</h3>
 
-    <!-- HOW TO ORDER -->
+                    <p class="text-gray-400 text-xs">Receive your quality Mabati right at your construction site.</p>
 
-    <section id="how-to-order" class="py-20 bg-brand-surface border-y border-gray-800">
+                </div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            </div>
 
-            <div class="text-center max-w-2xl mx-auto mb-16">
+        </div>
 
-                <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Simple Process</span>
+    </section>
 
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">How To Order From Pride Mabati</h2>
+    <!-- GALLERY -->
 
-            </div>
+    <section id="gallery" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
+        <div class="text-center max-w-2xl mx-auto mb-12">
 
+            <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Our Work</span>
 
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Mabati Profiles & Roofing Gallery</h2><p class="text-gray-400 text-xs mt-2">Representative roofing photographs for product illustration; confirm exact colour and profile availability with sales.</p><p class="text-gray-400 text-xs mt-2">Representative roofing photographs for product illustration; confirm exact colour and profile availability with sales.</p>
 
-                <div class="glass-card p-6 rounded-2xl text-center">
+        </div>
 
-                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">1</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
-                    <h3 class="text-xl font-bold text-white mb-2">Choose Profile & Gauge</h3>
+            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
 
-                    <p class="text-gray-400 text-xs">Select Gauge 28, 30, or G32 Reject Grey sheets from our catalogue.</p>
+                <img src="assets/images/products/roman-tile-mabati.jpg" alt="Tile Roof" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
 
-                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
 
-                <div class="glass-card p-6 rounded-2xl text-center">
+                    <span class="text-white text-xs font-bold">Roman Tile Matte Finish</span>
 
-                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">2</div>
+                </div>
 
-                    <h3 class="text-xl font-bold text-white mb-2">Estimate or Cart</h3>
+            </div>
 
-                    <p class="text-gray-400 text-xs">Add items or use our automated calculator to compile your list.</p>
+            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
 
-                </div>
+                <img src="assets/images/products/box-profile-matte.jpg" alt="Box Profile" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
 
-                <div class="glass-card p-6 rounded-2xl text-center">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
 
-                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">3</div>
+                    <span class="text-white text-xs font-bold">Box Profile Matte Finish G28</span>
 
-                    <h3 class="text-xl font-bold text-white mb-2">WhatsApp Order</h3>
+                </div>
 
-                    <p class="text-gray-400 text-xs">Instantly transfer your cart list to our Ruiru sales desk via WhatsApp.</p>
+            </div>
 
-                </div>
+            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
 
-                <div class="glass-card p-6 rounded-2xl text-center">
+                <img src="assets/images/products/zeeh-tile.jpg" alt="Zeeh Tile" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
 
-                    <div class="w-12 h-12 bg-brand-400 text-black font-black text-xl rounded-xl flex items-center justify-center mx-auto mb-4">4</div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
 
-                    <h3 class="text-xl font-bold text-white mb-2">Fast Dispatch</h3>
+                    <span class="text-white text-xs font-bold">Zeeh Tile Glossy Finish</span>
 
-                    <p class="text-gray-400 text-xs">Receive your quality Mabati right at your construction site.</p>
+                </div>
 
-                </div>
+            </div>
 
-            </div>
+        </div>
 
-        </div>
+    </section>
 
-    </section>
+    <!-- ABOUT & CONTACT -->
 
+    <section id="about" class="py-20 bg-brand-surface border-y border-gray-800">
 
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-    <!-- GALLERY -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
-    <section id="gallery" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="space-y-6">
 
-        <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Pride Mabati Limited</span>
 
-            <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Our Work</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Where Quality Meets Affordability</h2>
 
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-1">Mabati Profiles & Roofing Gallery</h2><p class="text-gray-400 text-xs mt-2">Representative roofing photographs for product illustration; confirm exact colour and profile availability with sales.</p><p class="text-gray-400 text-xs mt-2">Representative roofing photographs for product illustration; confirm exact colour and profile availability with sales.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">
 
-        </div>
+                        Manufacturer of top-grade steel roofing sheets and structural accessories. Visit our sales office or contact us directly for customized orders.
 
+                    </p>
 
+                    <div class="space-y-2 text-xs text-gray-300">
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <p><i class="fa-solid fa-location-dot text-brand-400 mr-2"></i> Mobile Plaza, Thika Road, Ruiru</p>
 
-            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
+                        <p><i class="fa-solid fa-box-archive text-brand-400 mr-2"></i> P.O. Box 76859 - 00620, Nairobi</p>
 
-                <img src="assets/images/products/roman-tile-mabati.jpg" alt="Tile Roof" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                        <p><i class="fa-solid fa-phone text-brand-400 mr-2"></i> 0704316682</p>
 
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
+                        <p><i class="fa-solid fa-globe text-brand-400 mr-2"></i> www.pridemabati.co.ke</p>
 
-                    <span class="text-white text-xs font-bold">Roman Tile Matte Finish</span>
+                    </div>
 
-                </div>
+                </div>
 
-            </div>
+                <div id="contact" class="glass-card p-8 rounded-2xl scroll-mt-28">
 
-            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
+                    <h3 class="text-xl font-bold text-white mb-6">Contact Factory Sales Desk</h3>
 
-                <img src="assets/images/products/box-profile-matte.jpg" alt="Box Profile" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    <form onsubmit="handleContactSubmit(event)" class="space-y-4">
 
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
+                        <input name="name" type="text" placeholder="Full Name" aria-label="Full name" autocomplete="name" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400">
 
-                    <span class="text-white text-xs font-bold">Box Profile Matte Finish G28</span>
+                        <input name="phone" type="tel" placeholder="Phone Number" aria-label="Phone number" autocomplete="tel" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400">
 
-                </div>
+                        <textarea name="inquiry" rows="3" placeholder="Inquire about profile quantities or custom sizing..." aria-label="Your inquiry" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400"></textarea>
 
-            </div>
+                        <button type="submit" class="w-full py-3 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all">Submit Inquiry</button>
 
-            <div class="glass-card rounded-2xl overflow-hidden h-64 relative group">
+                    </form>
 
-                <img src="assets/images/products/zeeh-tile.jpg" alt="Zeeh Tile" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                </div>
 
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-4 flex items-end">
+            </div>
 
-                    <span class="text-white text-xs font-bold">Zeeh Tile Glossy Finish</span>
+        </div>
 
-                </div>
+    </section>
 
-            </div>
+    <!-- FOOTER -->
 
-        </div>
+    <footer class="bg-[#0a0a0a] border-t border-gray-800 text-gray-400 text-sm py-12">
 
-    </section>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
 
+            <div class="flex items-center space-x-3">
 
+                <img src="assets/images/pride-mabati-logo.svg" alt="Pride Mabati logo" class="h-12 w-16 object-contain rounded-lg bg-white p-1">
 
-    <!-- ABOUT & CONTACT -->
+                <span class="text-lg font-bold text-white">PRIDE <span class="text-brand-400">MABATI</span></span>
 
-    <section id="about" class="py-20 bg-brand-surface border-y border-gray-800">
+            </div>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-xs text-gray-500">&copy; 2026 Pride Mabati Limited. All rights reserved. Official Customer Catalogue.</p>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        </div>
 
-                <div class="space-y-6">
+    </footer>
 
-                    <span class="text-brand-400 font-bold text-xs uppercase tracking-widest">Pride Mabati Limited</span>
+    <!-- CART DRAWER -->
 
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Where Quality Meets Affordability</h2>
+    <div id="cartDrawer" class="fixed inset-y-0 right-0 w-full max-w-md bg-[#141414] border-l border-gray-800 z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
 
-                    <p class="text-gray-400 text-sm leading-relaxed">
+        <div class="p-4 border-b border-gray-800 flex justify-between items-center bg-gray-900/50">
 
-                        Manufacturer of top-grade steel roofing sheets and structural accessories. Visit our sales office or contact us directly for customized orders.
+            <h3 class="font-bold text-white flex items-center"><i class="fa-solid fa-cart-shopping text-brand-400 mr-2"></i> Your Order List</h3>
 
-                    </p>
+            <button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-white p-2">
 
-                    <div class="space-y-2 text-xs text-gray-300">
+                <i class="fa-solid fa-xmark text-xl"></i>
 
-                        <p><i class="fa-solid fa-location-dot text-brand-400 mr-2"></i> Mobile Plaza, Thika Road, Ruiru</p>
+            </button>
 
-                        <p><i class="fa-solid fa-box-archive text-brand-400 mr-2"></i> P.O. Box 76859 - 00620, Nairobi</p>
+        </div>
 
-                        <p><i class="fa-solid fa-phone text-brand-400 mr-2"></i> 0704316682</p>
+        <div id="cartItemsList" class="flex-1 overflow-y-auto p-4 space-y-4">
 
-                        <p><i class="fa-solid fa-globe text-brand-400 mr-2"></i> www.pridemabati.co.ke</p>
+            <!-- Dynamic Cart Content -->
 
-                    </div>
+        </div>
 
-                </div>
+        <div class="p-4 border-t border-gray-800 bg-gray-900/50 space-y-4">
 
+            <div class="flex justify-between items-center text-sm font-bold text-white">
 
+                <span>Total Estimate:</span>
 
-                <div class="glass-card p-8 rounded-2xl">
+                <span id="cartGrandTotal" class="text-brand-400 text-lg">KSh 0</span>
 
-                    <h3 class="text-xl font-bold text-white mb-6">Contact Factory Sales Desk</h3>
+            </div>
 
-                    <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+            <button onclick="checkoutToWhatsApp()" class="w-full py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold rounded-xl flex items-center justify-center space-x-2 transition-all">
 
-                        <input name="name" type="text" placeholder="Full Name" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
 
-                        <input name="phone" type="tel" placeholder="Phone Number" required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400">
+                <span>Order via WhatsApp Direct</span>
 
-                        <textarea name="inquiry" rows="3" placeholder="Inquire about profile quantities or custom sizing..." required class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-2.5 text-white text-sm focus:outline-none focus:border-brand-400"></textarea>
+            </button>
 
-                        <button type="submit" class="w-full py-3 bg-brand-400 hover:bg-brand-300 text-black font-bold rounded-xl transition-all">Submit Inquiry</button>
+        </div>
 
-                    </form>
+    </div>
 
-                </div>
+    <!-- JAVASCRIPT LOGIC & CATALOGUE DATA -->
 
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- FOOTER -->
-
-    <footer class="bg-[#0a0a0a] border-t border-gray-800 text-gray-400 text-sm py-12">
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-
-            <div class="flex items-center space-x-3">
-
-                <img src="assets/images/pride-mabati-logo.svg" alt="Pride Mabati logo" class="h-12 w-16 object-contain rounded-lg bg-white p-1">
-
-                <span class="text-lg font-bold text-white">PRIDE <span class="text-brand-400">MABATI</span></span>
-
-            </div>
-
-            <p class="text-xs text-gray-500">&copy; 2026 Pride Mabati Limited. All rights reserved. Official Customer Catalogue.</p>
-
-        </div>
-
-    </footer>
-
-
-
-    <!-- CART DRAWER -->
-
-    <div id="cartDrawer" class="fixed inset-y-0 right-0 w-full max-w-md bg-[#141414] border-l border-gray-800 z-50 transform translate-x-full transition-transform duration-300 ease-in-out shadow-2xl flex flex-col">
-
-        <div class="p-4 border-b border-gray-800 flex justify-between items-center bg-gray-900/50">
-
-            <h3 class="font-bold text-white flex items-center"><i class="fa-solid fa-cart-shopping text-brand-400 mr-2"></i> Your Order List</h3>
-
-            <button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-white p-2">
-
-                <i class="fa-solid fa-xmark text-xl"></i>
-
-            </button>
-
-        </div>
-
-
-
-        <div id="cartItemsList" class="flex-1 overflow-y-auto p-4 space-y-4">
-
-            <!-- Dynamic Cart Content -->
-
-        </div>
-
-
-
-        <div class="p-4 border-t border-gray-800 bg-gray-900/50 space-y-4">
-
-            <div class="flex justify-between items-center text-sm font-bold text-white">
-
-                <span>Total Estimate:</span>
-
-                <span id="cartGrandTotal" class="text-brand-400 text-lg">KSh 0</span>
-
-            </div>
-
-            <button onclick="checkoutToWhatsApp()" class="w-full py-3.5 bg-green-600 hover:bg-green-500 text-white font-bold rounded-xl flex items-center justify-center space-x-2 transition-all">
-
-                <i class="fa-brands fa-whatsapp text-xl"></i>
-
-                <span>Order via WhatsApp Direct</span>
-
-            </button>
-
-        </div>
-
-    </div>
-
-
-
-    <!-- JAVASCRIPT LOGIC & CATALOGUE DATA -->
-
-    <script>
+    <script>
         // Product catalogue retained from the supplied Pride Mabati website source.
         const PRODUCTS_DATABASE = [
 
-            // 1. Premium Roofing Tiles
+            // 1. Premium Roofing Tiles
 
-            { id: 101, name: 'Roman Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Matte Finish - Gauge 28.' },
+            { id: 101, name: 'Roman Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Matte Finish - Gauge 28.' },
 
-            { id: 102, name: 'Roman Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Matte Finish - Gauge 30.' },
+            { id: 102, name: 'Roman Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Matte Finish - Gauge 30.' },
 
-            { id: 103, name: 'Roman Tile Glossy Finish', category: 'tiles', gauge: '30', finish: 'GLOSSY', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Glossy Finish - Gauge 30.' },
+            { id: 103, name: 'Roman Tile Glossy Finish', category: 'tiles', gauge: '30', finish: 'GLOSSY', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Roman Tile Glossy Finish - Gauge 30.' },
 
+            { id: 104, name: 'Zeeh Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Matte Finish - Gauge 28.' },
 
+            { id: 105, name: 'Zeeh Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Matte Finish - Gauge 30.' },
 
-            { id: 104, name: 'Zeeh Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Matte Finish - Gauge 28.' },
+            { id: 106, name: 'Zeeh Tile Glossy Finish', category: 'tiles', gauge: '30', finish: 'GLOSSY', price: 550, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Glossy Finish - Gauge 30.' },
 
-            { id: 105, name: 'Zeeh Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Matte Finish - Gauge 30.' },
+            { id: 107, name: 'Brick Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Brick Tile Matte Finish - Gauge 28.' },
 
-            { id: 106, name: 'Zeeh Tile Glossy Finish', category: 'tiles', gauge: '30', finish: 'GLOSSY', price: 550, unit: 'meter', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Zeeh Tile Glossy Finish - Gauge 30.' },
+            { id: 108, name: 'Brick Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Brick Tile Matte Finish - Gauge 30.' },
 
+            // 2. Box & Corrugated Profiles
 
+            { id: 201, name: 'Box Profile Matte Finish', category: 'box_corrugated', gauge: '28', finish: 'MATTE', price: 650, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Matte Finish - Gauge 28.' },
 
-            { id: 107, name: 'Brick Tile Matte Finish', category: 'tiles', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Brick Tile Matte Finish - Gauge 28.' },
+            { id: 202, name: 'Box Profile Matte Finish', category: 'box_corrugated', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Matte Finish - Gauge 30.' },
 
-            { id: 108, name: 'Brick Tile Matte Finish', category: 'tiles', gauge: '30', finish: 'MATTE', price: 580, unit: 'meter', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Brick Tile Matte Finish - Gauge 30.' },
+            { id: 203, name: 'Box Profile Glossy Finish', category: 'box_corrugated', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Glossy Finish - Gauge 30.' },
 
+            { id: 204, name: 'Corrugated Matte Finish', category: 'box_corrugated', gauge: '28', finish: 'MATTE', price: 660, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Matte - Gauge 28.' },
 
+            { id: 205, name: 'Corrugated Matte Finish', category: 'box_corrugated', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Matte - Gauge 30.' },
 
-            // 2. Box & Corrugated Profiles
+            { id: 206, name: 'Corrugated Glossy Finish', category: 'box_corrugated', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Glossy - Gauge 30.' },
 
-            { id: 201, name: 'Box Profile Matte Finish', category: 'box_corrugated', gauge: '28', finish: 'MATTE', price: 650, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Matte Finish - Gauge 28.' },
+            { id: 207, name: 'Corrugated Reject Mabati (Colour Grey)', category: 'box_corrugated', gauge: '32', finish: 'REJECT GREY', price: 300, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Special Budget Corrugated Reject Mabati G32 in Colour Grey.' },
 
-            { id: 202, name: 'Box Profile Matte Finish', category: 'box_corrugated', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Matte Finish - Gauge 30.' },
+            // 3. Ridges, Valleys & Structural Accessories
 
-            { id: 203, name: 'Box Profile Glossy Finish', category: 'box_corrugated', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Box Profile Glossy Finish - Gauge 30.' },
+            { id: 301, name: 'Ridge Cap Roll Top Matte', category: 'accessories', gauge: '28', finish: 'MATTE', price: 700, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Roll Top Matte - Gauge 28.' },
 
+            { id: 302, name: 'Ridge Cap Roll Top Matte', category: 'accessories', gauge: '30', finish: 'MATTE', price: 600, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Roll Top Matte - Gauge 30.' },
 
+            { id: 303, name: 'Ridge Cap Matte', category: 'accessories', gauge: '28', finish: 'MATTE', price: 750, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Matte Finish - Gauge 28.' },
 
-            { id: 204, name: 'Corrugated Matte Finish', category: 'box_corrugated', gauge: '28', finish: 'MATTE', price: 660, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Matte - Gauge 28.' },
+            { id: 304, name: 'Ridge Cap Matte', category: 'accessories', gauge: '30', finish: 'MATTE', price: 650, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Matte Finish - Gauge 30.' },
 
-            { id: 205, name: 'Corrugated Matte Finish', category: 'box_corrugated', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Matte - Gauge 30.' },
+            { id: 305, name: 'Ridge Cap Glossy', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 500, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Glossy Finish - Gauge 30.' },
 
-            { id: 206, name: 'Corrugated Glossy Finish', category: 'box_corrugated', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/06/IMG-20240110-WA0034.jpg', desc: 'Corrugated Standard Glossy - Gauge 30.' },
+            { id: 306, name: 'Valley Matte Finish', category: 'accessories', gauge: '28', finish: 'MATTE', price: 750, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Matte Finish - Gauge 28.' },
 
-            { id: 207, name: 'Corrugated Reject Mabati (Colour Grey)', category: 'box_corrugated', gauge: '32', finish: 'REJECT GREY', price: 300, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Special Budget Corrugated Reject Mabati G32 in Colour Grey.' },
+            { id: 307, name: 'Valley Matte Finish', category: 'accessories', gauge: '30', finish: 'MATTE', price: 650, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Matte Finish - Gauge 30.' },
 
+            { id: 308, name: 'Valley Glossy Finish', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 500, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Glossy Finish - Gauge 30.' },
 
+            { id: 309, name: 'Plain Sheet Matte Finish', category: 'accessories', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Matte Finish - Gauge 28.' },
 
-            // 3. Ridges, Valleys & Structural Accessories
+            { id: 310, name: 'Plain Sheet Matte Finish', category: 'accessories', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Matte Finish - Gauge 30.' },
 
-            { id: 301, name: 'Ridge Cap Roll Top Matte', category: 'accessories', gauge: '28', finish: 'MATTE', price: 700, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Roll Top Matte - Gauge 28.' },
+            { id: 311, name: 'Plain Sheet Glossy Finish', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Glossy Finish - Gauge 30.' },
 
-            { id: 302, name: 'Ridge Cap Roll Top Matte', category: 'accessories', gauge: '30', finish: 'MATTE', price: 600, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Roll Top Matte - Gauge 30.' },
+            { id: 312, name: 'Roofing Nails', category: 'accessories', gauge: 'Hardware', finish: 'STANDARD', price: 250, unit: 'KG', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Quality Roofing Nails per KG.' },
 
-            { id: 303, name: 'Ridge Cap Matte', category: 'accessories', gauge: '28', finish: 'MATTE', price: 750, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Matte Finish - Gauge 28.' },
-
-            { id: 304, name: 'Ridge Cap Matte', category: 'accessories', gauge: '30', finish: 'MATTE', price: 650, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Matte Finish - Gauge 30.' },
-
-            { id: 305, name: 'Ridge Cap Glossy', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 500, unit: 'pc', image: 'https://maishmabati.com/assets/p-roman-DxrP3qcY.jpg', desc: 'Ridge Cap Glossy Finish - Gauge 30.' },
-
-
-
-            { id: 306, name: 'Valley Matte Finish', category: 'accessories', gauge: '28', finish: 'MATTE', price: 750, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Matte Finish - Gauge 28.' },
-
-            { id: 307, name: 'Valley Matte Finish', category: 'accessories', gauge: '30', finish: 'MATTE', price: 650, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Matte Finish - Gauge 30.' },
-
-            { id: 308, name: 'Valley Glossy Finish', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 500, unit: 'pc', image: 'https://static.wixstatic.com/media/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg/v1/fill/w_606%2Ch_455%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/e26807_c6422a07ec8a4216bc6b3bfd7f93a1e4~mv2.jpg', desc: 'Valley Flashing Glossy Finish - Gauge 30.' },
-
-
-
-            { id: 309, name: 'Plain Sheet Matte Finish', category: 'accessories', gauge: '28', finish: 'MATTE', price: 680, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Matte Finish - Gauge 28.' },
-
-            { id: 310, name: 'Plain Sheet Matte Finish', category: 'accessories', gauge: '30', finish: 'MATTE', price: 550, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Matte Finish - Gauge 30.' },
-
-            { id: 311, name: 'Plain Sheet Glossy Finish', category: 'accessories', gauge: '30', finish: 'GLOSSY', price: 480, unit: 'meter', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Plain Sheet Glossy Finish - Gauge 30.' },
-
-
-
-            { id: 312, name: 'Roofing Nails', category: 'accessories', gauge: 'Hardware', finish: 'STANDARD', price: 250, unit: 'KG', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Quality Roofing Nails per KG.' },
-
-            { id: 313, name: 'Rubber Washers', category: 'accessories', gauge: 'Hardware', finish: 'STANDARD', price: 100, unit: 'Packet', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Rubber Washers per Packet.' }
+            { id: 313, name: 'Rubber Washers', category: 'accessories', gauge: 'Hardware', finish: 'STANDARD', price: 100, unit: 'Packet', image: 'https://fastlanehardware.co.ke/wp-content/uploads/2024/03/8512654dec194e6ab98f405dbd263015-633x510.jpg', desc: 'Rubber Washers per Packet.' }
         ];
 
         const CART_STORAGE_KEY = 'pride_mabati_cart';
@@ -1102,6 +1007,8 @@
                 ? 'fa-solid fa-lock text-brand-400'
                 : 'fa-solid fa-lock-open text-green-400';
             if (status) status.textContent = isPriceEncrypted ? 'Prices: Encrypted' : 'Prices: Visible';
+            const toggle = byId('priceToggleBtn');
+            if (toggle) toggle.setAttribute('aria-pressed', String(isPriceEncrypted));
             if (notice) notice.classList.toggle('hidden', !isPriceEncrypted);
         }
 
@@ -1380,7 +1287,13 @@
         }
 
         function toggleMobileMenu() {
-            byId('mobileMenu')?.classList.toggle('hidden');
+            const menu = byId('mobileMenu');
+            const toggle = document.querySelector('[aria-controls="mobileMenu"]');
+            if (!menu) return;
+            const isOpening = menu.classList.contains('hidden');
+            menu.classList.toggle('hidden', !isOpening);
+            menu.hidden = !isOpening;
+            if (toggle) toggle.setAttribute('aria-expanded', String(isOpening));
         }
 
         function checkoutToWhatsApp() {
